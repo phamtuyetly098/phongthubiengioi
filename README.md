@@ -1,4 +1,5 @@
 # phongthubiengioi
+An incredibly engaging game—gain a deep understanding of Vietnamese history (1945–1990)! Dive into dramatic battles where you are free to experiment with a variety of unique military doctrines. The challenges never repeat, as combat objectives and victory conditions constantly shift across different historical eras.
 <img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/c4c10613-c436-4ecb-9946-56e0926b27a7" />
 
 <img width="151" height="296" alt="image" src="https://github.com/user-attachments/assets/1a9b41c3-69a3-4e7d-a173-3d1b91154b87" />
