@@ -45,7 +45,3 @@ Hoặc thông qua trang Google Play của ứng dụng:
 ---
 
 © Border Defense - Phòng Thủ Biên Giới
-
----
-
-© Border Defense - Phòng Thủ Biên Giới
