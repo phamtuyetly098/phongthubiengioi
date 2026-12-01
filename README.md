@@ -2,7 +2,11 @@
 **Phòng Thủ Biên Giới** là tựa game chiến thuật thủ thành lấy cảm hứng từ những tuyến phòng thủ biên giới của Việt Nam.
 
 Người chơi sẽ vào vai chỉ huy tuyến phòng thủ, xây dựng hệ thống hỏa lực, nâng cấp công trình quân sự và chống lại các đợt tấn công ngày càng mạnh từ kẻ thù.
+
 <img width="240" height="240" alt="image" src="https://github.com/user-attachments/assets/c4c10613-c436-4ecb-9946-56e0926b27a7" />
+
+### ⚔️ Chiến Trường Khốc Liệt
+Nhiều đội quân, nhiều chiến thuật và học thuyết quân sự khác nhau
 
 <img width="151" height="296" alt="image" src="https://github.com/user-attachments/assets/1a9b41c3-69a3-4e7d-a173-3d1b91154b87" />
 <img width="151" height="296" alt="image" src="https://github.com/user-attachments/assets/c5c70ade-c392-4580-8ec9-fefe0b504078" />
