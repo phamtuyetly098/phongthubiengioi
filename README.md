@@ -12,6 +12,10 @@ Nhiều đội quân, nhiều chiến thuật và học thuyết quân sự khá
 <img width="151" height="296" alt="image" src="https://github.com/user-attachments/assets/c5c70ade-c392-4580-8ec9-fefe0b504078" />
 <img width="151" height="296" alt="image" src="https://github.com/user-attachments/assets/fbce77c5-cffd-4a8c-9ce2-eca0a6589454" />
 
+### 📈 Tiến Trình Phát Triển Liên Tục
+<img width="870" height="1884" alt="image" src="https://github.com/user-attachments/assets/2fb36e2e-2a3b-4f10-9192-18cf0c8142f9" />
+<img width="870" height="1884" alt="image" src="https://github.com/user-attachments/assets/93bb9db1-83b7-4d68-b7ad-c7f9fd321784" />
+<img width="870" height="1884" alt="image" src="https://github.com/user-attachments/assets/7f77d147-9a19-402d-a6ea-d49d8553fb24" />
 
 ## Tải Game
 
