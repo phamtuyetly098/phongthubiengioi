@@ -34,7 +34,17 @@ Nhiều đội quân, nhiều chiến thuật và học thuyết quân sự khá
 
 ## Liên Hệ
 
-Nếu có bất kỳ góp ý hoặc báo lỗi trong quá trình chơi, vui lòng liên hệ đội ngũ phát triển thông qua trang Google Play của ứng dụng.
+Nếu có bất kỳ góp ý, báo lỗi hoặc hỗ trợ liên quan đến trò chơi, vui lòng liên hệ:
+
+📧 Email: phamtuyetly098@gmail.com
+
+Hoặc thông qua trang Google Play của ứng dụng:
+
+👉 [Phòng Thủ Biên Giới trên Google Play](https://play.google.com/store/apps/details?id=com.lystudio.phongthubiengioi)
+
+---
+
+© Border Defense - Phòng Thủ Biên Giới
 
 ---
 
